@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Defaults; overwritten at runtime from brand.config.ts */
+  --color-cream: 245 240 233;
+  --color-champagne: 214 191 167;
+  --color-cocoa: 109 81 66;
+  --color-ink: 48 37 31;
+  --color-paper: 252 250 247;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream font-sans text-ink antialiased; overflow-x: clip; }
+  h1, h2, h3 { @apply font-serif font-medium leading-[1.05] tracking-tight; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-cocoa; }
+  ::selection { @apply bg-champagne text-ink; }
+}
+
+@layer components {
+  .display { @apply font-serif text-[clamp(2.75rem,8vw,6.5rem)] font-medium leading-[0.98] tracking-tight; }
+  .eyebrow { @apply text-[11px] font-medium uppercase tracking-luxe text-cocoa; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

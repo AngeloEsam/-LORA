@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ÉLORA — Premium Women's Handbags</title>
+    <meta name="description" content="Timeless silhouettes. Modern elegance. Premium women's handbags made for every moment." />
+    <meta name="theme-color" content="#F5F0E9" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!-- Per client: set a canonical URL and make og:image an ABSOLUTE URL after deploying. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ÉLORA" />
+    <meta property="og:title" content="ÉLORA — Premium Women's Handbags" />
+    <meta property="og:description" content="Timeless silhouettes. Modern elegance." />
+    <meta property="og:image" content="/images/hero/hero-alt.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Preload only the LCP image, with the same srcset the <img> uses so mobile doesn't fetch both. -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/hero/hero-bag.webp"
+      imagesrcset="/images/hero/hero-bag-800.webp 800w, /images/hero/hero-bag.webp 1600w"
+      imagesizes="(min-width:1024px) 55vw, 100vw"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>ÉLORA — Premium women's handbags. Please enable JavaScript to view this site.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
