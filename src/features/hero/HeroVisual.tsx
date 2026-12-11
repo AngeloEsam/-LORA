@@ -33,8 +33,8 @@ export function HeroVisual({ eventSource }: Props) {
       const id = window.requestIdleCallback(start, { timeout: 1200 });
       return () => window.cancelIdleCallback(id);
     }
-    const id = window.setTimeout(start, 400);
-    return () => window.clearTimeout(id);
+    const id = (window as Window).setTimeout(start, 400);
+    return () => (window as Window).clearTimeout(id);
   }, [use3D]);
 
   // Stop rendering when the hero scrolls out of view.
